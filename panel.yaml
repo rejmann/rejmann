@@ -53,7 +53,7 @@ sections:
   - title: null                 # a primeira seção não tem cabeçalho
     rows:
       - { key: "OS",     value: "Windows 11, Android 16, Linux" }
-      - { key: "Uptime", value: "28 years, 3 months, 19 days", id: age_data }
+      - { key: "Uptime", value: "28 years, 3 months, 20 days", id: age_data }
       - { key: "Host",   value: "Codarme Sistemas, Ltda" }
       - { key: "Kernel", value: "Developer" }
       - { key: "IDE",    value: "VSCode" }
@@ -72,13 +72,13 @@ sections:
   - title: "GitHub Stats"
     fields:                       # contrato com o today.py — mexa só se ele mudar
       repo_data:     { value: "34" }
-      contrib_data:  { value: "57" }
+      contrib_data:  { value: "58" }
       star_data:     { value: "7" }
-      commit_data:   { value: "6,898" }
+      commit_data:   { value: "6,998" }
       follower_data: { value: "23" }
-      loc_data:      { value: "4,579,759" }
-      loc_add:       { value: "12,414,991", class: addColor, prefix: "++" }
-      loc_del:       { value: "7,835,232", class: delColor, prefix: "--" }
+      loc_data:      { value: "4,652,277" }
+      loc_add:       { value: "12,541,521", class: addColor, prefix: "++" }
+      loc_del:       { value: "7,889,244", class: delColor, prefix: "--" }
     rows:
       - "{Repos:repo_data}"
       - "{Contributed:contrib_data}"
