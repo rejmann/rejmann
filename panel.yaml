@@ -53,7 +53,7 @@ sections:
   - title: null                 # a primeira seção não tem cabeçalho
     rows:
       - { key: "OS",     value: "Windows 11, Android 16, Linux" }
-      - { key: "Uptime", value: "28 years, 3 months, 23 days", id: age_data }
+      - { key: "Uptime", value: "28 years, 3 months, 25 days", id: age_data }
       - { key: "Host",   value: "Codarme Sistemas, Ltda" }
       - { key: "Kernel", value: "Developer" }
       - { key: "IDE",    value: "VSCode" }
@@ -74,11 +74,11 @@ sections:
       repo_data:     { value: "34" }
       contrib_data:  { value: "58" }
       star_data:     { value: "7" }
-      commit_data:   { value: "7,018" }
+      commit_data:   { value: "7,046" }
       follower_data: { value: "23" }
-      loc_data:      { value: "4,653,204" }
-      loc_add:       { value: "12,544,589", class: addColor, prefix: "++" }
-      loc_del:       { value: "7,891,385", class: delColor, prefix: "--" }
+      loc_data:      { value: "4,654,837" }
+      loc_add:       { value: "12,550,881", class: addColor, prefix: "++" }
+      loc_del:       { value: "7,896,044", class: delColor, prefix: "--" }
     rows:
       - "{Repos:repo_data}"
       - "{Contributed:contrib_data}"
